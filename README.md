@@ -20,3 +20,15 @@ Most of us plan our work in Jira, a calendar app or a notes tool — and still f
 ## The idea
 
 Paper will not replace your tools. But twenty minutes with a printed planner on a Sunday evening is often the difference between a week that happens to you and a week you planned.
+
+## Find FolarraStudio
+
+- Website: [folarrastudio.com](https://folarrastudio.com/)
+- Facebook: [facebook.com/folarrastudio](https://www.facebook.com/folarrastudio)
+- YouTube: [youtube.com/@folarrastudio](https://www.youtube.com/@folarrastudio)
+- Instagram: `@folarrastudio`
+- X: [x.com/folarrastudio](https://x.com/folarrastudio)
+- LinkedIn: [linkedin.com/company/folarrastudio](https://www.linkedin.com/company/folarrastudio)
+- GitHub: [github.com/folarrastudio](https://github.com/folarrastudio)
+- Product Hunt: [producthunt.com/@folarrastudio](https://www.producthunt.com/@folarrastudio)
+- Linktree: [linktr.ee/folarrastudio](https://linktr.ee/folarrastudio)
